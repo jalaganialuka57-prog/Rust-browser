@@ -1,0 +1,4 @@
+https://doc.rust-lang.org/book/
+https://en.wikipedia.org/wiki/Rust_(programming_language)
+https://en.wikipedia.org/wiki/Georgia_(country)
+https://en.wikipedia.org/wiki/Philosophy

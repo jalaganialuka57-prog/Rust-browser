@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080f20">
+<title>HARA — Explore beyond</title>
+<style>
+:root{color-scheme:dark;--bg:#080f20;--blue:#3998ff;--cyan:#67d9ff;--muted:#91a5c4}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;padding:42px 22px 30px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 22%,#16335c 0%,#0c1b35 34%,var(--bg) 72%);color:#f4f8ff;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden}
+.glow{position:absolute;width:240px;height:240px;top:8%;left:50%;transform:translateX(-50%);border-radius:50%;background:#1687ff;filter:blur(110px);opacity:.18;pointer-events:none}
+.brand{position:relative;text-align:center;margin-bottom:36px}.mark{width:68px;height:68px;margin:0 auto 18px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(145deg,#62d8ff,#2675ff 65%,#1950bd);box-shadow:0 12px 38px #167bff55,inset 0 1px 1px #ffffff80;font-size:40px;font-weight:800;color:white}.word{font-size:34px;letter-spacing:.24em;font-weight:750;margin-left:.24em}.tag{margin-top:9px;color:var(--muted);font-size:13px;letter-spacing:.08em}
+form{position:relative;width:min(100%,520px);margin-bottom:28px}.search{width:100%;height:58px;padding:0 22px;border:1px solid #46658d88;border-radius:19px;outline:none;background:#152744d9;color:#fff;font-size:16px;box-shadow:0 14px 40px #0004;transition:.2s}.search:focus{border-color:var(--blue);box-shadow:0 0 0 4px #3998ff20,0 14px 40px #0004}.search::placeholder{color:#8da3c3}
+.section{width:min(100%,520px);color:#91a5c4;font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin:0 0 12px 5px}.sites{width:min(100%,520px);display:grid;grid-template-columns:repeat(4,1fr);gap:11px}.site{min-height:88px;border:1px solid #2c4668;background:linear-gradient(145deg,#172c49,#101e35);border-radius:17px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:9px;color:#dceaff;text-decoration:none;font-size:12px;transition:transform .18s,border-color .18s}.site:active{transform:scale(.97)}.glyph{width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:#2b72c9;color:white;font-size:15px;font-weight:700}.site:nth-child(2) .glyph{background:#b33b3b}.site:nth-child(3) .glyph{background:#303d59}.site:nth-child(4) .glyph{background:#e46b36}
+.footer{margin-top:42px;color:#637a9c;font-size:11px;letter-spacing:.06em}@media(max-width:360px){.sites{grid-template-columns:repeat(2,1fr)}.word{font-size:29px}}
+</style>
+</head>
+<body><div class="glow"></div>
+<header class="brand"><div class="mark">H</div><div class="word">HARA</div><div class="tag">EXPLORE BEYOND.</div></header>
+<form action="https://www.google.com/search" method="get"><input class="search" name="q" type="search" placeholder="Search the web or enter a URL…" autocomplete="off" autofocus></form>
+<div class="section">Quick access</div>
+<nav class="sites">
+<a class="site" href="https://youtube.com"><span class="glyph">▶</span>YouTube</a>
+<a class="site" href="https://wikipedia.org"><span class="glyph">W</span>Wikipedia</a>
+<a class="site" href="https://github.com"><span class="glyph">⌘</span>GitHub</a>
+<a class="site" href="https://reddit.com"><span class="glyph">r/</span>Reddit</a>
+</nav>
+<div class="footer">A CLEARER WAY TO EXPLORE</div>
+</body></html>
