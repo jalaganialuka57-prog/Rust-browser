@@ -5,11 +5,13 @@ import android.app.AlertDialog
 import android.graphics.Color
 import android.graphics.Typeface
 import android.graphics.drawable.GradientDrawable
+import android.os.Build
 import android.os.Bundle
 import android.view.Gravity
 import android.view.View
 import android.view.inputmethod.EditorInfo
 import android.webkit.WebChromeClient
+import android.webkit.WebSettings
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import android.widget.EditText
@@ -55,7 +57,7 @@ class MainActivity : Activity() {
             true
         }
 
-        pages = FrameLayout(this).apply { setBackgroundColor(Color.WHITE) }
+        pages = FrameLayout(this).apply { setBackgroundColor(navy) }
         val root = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
             setBackgroundColor(navy)
@@ -144,7 +146,8 @@ class MainActivity : Activity() {
 
     private fun newTab(url: String = "file:///android_asset/home.html") {
         val tab = WebView(this).apply {
-            setBackgroundColor(Color.WHITE)
+            setBackgroundColor(navy)
+            enableDarkMode(this)
             settings.javaScriptEnabled = true
             settings.domStorageEnabled = true
             settings.loadsImagesAutomatically = true
@@ -164,6 +167,15 @@ class MainActivity : Activity() {
         pages.addView(tab, FrameLayout.LayoutParams(-1, -1))
         showTab(tab)
         tab.loadUrl(url)
+    }
+
+    @Suppress("DEPRECATION")
+    private fun enableDarkMode(view: WebView) {
+        if (Build.VERSION.SDK_INT >= 33) {
+            view.settings.isAlgorithmicDarkeningAllowed = true
+        } else if (Build.VERSION.SDK_INT >= 29) {
+            view.settings.forceDark = WebSettings.FORCE_DARK_ON
+        }
     }
 
     private fun showTab(tab: WebView) {
